@@ -1,5 +1,0 @@
-qiskit
-qiskit-aer
-matplotlib
-pylatexnc
-qiskit[visualizations]

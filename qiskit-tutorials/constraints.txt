@@ -1,2 +1,0 @@
-docplex==2.15.194
-decorator==4.4.2
